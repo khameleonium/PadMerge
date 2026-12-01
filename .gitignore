@@ -1,7 +1,7 @@
 # Runtime state and Python cache
 state.json
 __pycache__/
-*.py[cod]
+*.py[co]
 *$py.class
 
 # OS / editor artifacts

@@ -1,0 +1,10 @@
+# Runtime state and Python cache
+state.json
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
